@@ -539,6 +539,7 @@ function MissionOverview() {
                 alignItems: 'center',
                 gap: '1rem'
               }}>
+                
                 <div style={{
                   width: '8px',
                   height: '8px',
