@@ -13,6 +13,12 @@ function App() {
           <button className="button">Click Me</button>
         </div>
         <ThemeToggle />
+        <div className="bg-secondary" style={{ padding: '2rem' }}>
+  <div className="card">Card Component</div>
+  <input className="input" placeholder="Input field" />
+  <button className="button">Primary Button</button>
+</div>
+
       </header>
     </div>
   );
