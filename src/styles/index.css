@@ -1,0 +1,12 @@
+/* index.css */
+body.light {
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+body.dark {
+  background-color: #1e1e2f;
+  color: #eee;
+}
+
+/* Optional: style buttons, cards, etc. based on theme */
