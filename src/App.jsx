@@ -5,9 +5,10 @@ import ThemeToggle from "./components/ThemeToggle";
 function App() {
   return (
     <div>
-      <Navbar />
-      <Sidebar />
-      <ThemeToggle />
+     <header>
+        <h1>Aero AI Dashboard</h1>
+        <ThemeToggle />
+      </header>
     </div>
   );
 }
